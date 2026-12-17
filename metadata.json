@@ -1,0 +1,6 @@
+{
+  "name": "Image Resize & Logo Studio",
+  "description": "Free client-side online tool to resize images in PX, inches, cm, mm and DPI, compress photos to exact KB/MB, edit logos with background removal, and convert images to JPG, PNG, and PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
